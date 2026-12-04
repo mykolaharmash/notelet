@@ -16,9 +16,6 @@
 
 https://github.com/user-attachments/assets/bce35ecf-aa85-49fa-b736-67994230d147
 
-> [!TIP]
-> Once you're done here, check my other project [AppView](https://appview.dev) to get an optimized website for your app. It will boost downloads coming from web search and AI suggestions.
-
 ## Installation (Swift Package Manager)
 
 1. In Xcode, open your app project.
